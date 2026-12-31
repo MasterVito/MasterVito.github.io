@@ -13,7 +13,7 @@ redirect_from:
 # 👋 About Me
 
 <div style="text-align: justify;">
-  I am a first year Statistics and Data Science PhD student at UCLA, advised by Prof. 
+  I am a second year Statistics and Data Science PhD student at UCLA, advised by Prof. 
   <a href="https://web.cs.ucla.edu/~kwchang/" target="_blank">Kai-Wei Chang</a> and Prof. <a href="http://www.stat.ucla.edu/~ywu/me.html" target="_blank">Ying Nian Wu</a>. 
   Before that, I earned my M.S. in Data Science from Tsinghua University and B.S. in Electronic Engineering from Sun Yat-sen University (SYSU).
   Currently, I'm a research intern at Microsoft AI Superintelligence Team, working with 
@@ -50,7 +50,7 @@ redirect_from:
 <br> Mentor: [Yeyun Gong](https://scholar.google.com/citations?user=piUkwMYAAAAJ&hl=en), [Paul Mineiro](https://scholar.google.com/citations?user=pl-qLQwAAAAJ&hl=en), [Weizhu Chen](https://scholar.google.com/citations?user=LG_E-4EAAAAJ&hl=en)
   + Self-improving coding agents by generating more compact, higher-quality trajectories.
 
-- (Nov. 2023 - Aug. 2025) Research Intern, Microsoft Research Asia & CoreAI (in person), Beijing, China.
+- (Nov. 2023 - May 2026) Research Intern, Microsoft Research Asia & CoreAI (in person), Beijing, China.
 <br> Mentor: [Yeyun Gong](https://scholar.google.com/citations?user=piUkwMYAAAAJ&hl=en), [Yelong Shen](https://scholar.google.com/citations?user=S6OFEFEAAAAJ&hl=en), [Weizhu Chen](https://scholar.google.com/citations?user=LG_E-4EAAAAJ&hl=en)
   + Pre-training and continual learning for large language models (LLMs).
   + Data-centric reinforcement learning for enhancing LLM reasoning.
